@@ -21,7 +21,7 @@ Littlehood, a Robinhood clone, is free-trading application ideal for investors w
 **(06/03/2019, 1-2 days)**
 * User will be able to follow/unfollow stocks
 
-**5. Stock Dashboard*
+**5. Stock Dashboard**
 **(06/05/2019, 3 days)**
 * User can view the performance of a stock over various time periods
 * User can view information about the company including key financial metrics 
