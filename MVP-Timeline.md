@@ -31,7 +31,7 @@ Littlehood, a Robinhood clone, is free-trading application ideal for investors w
 **(06/08/2019, 1 day)**
 * User be able to view a scatter plot graph showing earnings estimates vs actual 
 
-**7. Transaction**
+**7. Transaction and Production README**
 **(06/09/2019, 2 days)**
 * User will be able to buy/sell securities
 * User will be able to view a log of previous transactions
