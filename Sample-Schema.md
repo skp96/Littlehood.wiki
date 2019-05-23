@@ -13,6 +13,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on email, unique: true
+* index on username, unique: true
 * index on session_token, unique: true
 
 ### Stocks
@@ -33,11 +34,9 @@
 | user_id     | integer   | not null, indexed, foreign key, unique|
 | transaction_id | integer | not null, indexed, foreign key, unique|
 * user_id references Users
-* index on user_id
-* user_id unique: true
+* index on user_id, unique: true
 * transaction_id references Transactions
-* index on transaction_id
-* transaction_id unique: true
+* index on transaction_id, unique: true
 
 ### Portfolios Joins 
 | Column Name | Data Type | Details |
@@ -58,8 +57,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
-* index on user_id 
-* user_id unique: true
+* index on user_id, unique: true
 
 ### Watchlist Joins
 | Column Name | Data Type | Details |
@@ -69,8 +67,8 @@
 | watchlist_id | integer | not null, indexed, foreign key, unique |
 * stock_id references Stocks
 * watchlist_id references Watchlists
-* stock_id, unique: true
-* watchlist_id, unique: true
+* index on stock_id, unique: true
+* index on watchlist_id, unique: true
 
 
 ### Transactions
@@ -83,7 +81,5 @@
 | shares | integer | not null | 
 * portfolio references Portfolios
 * symbol_id references Stocks
-* index on portfolio
-* index on symbol_id 
-* portfolio_id, unique: true,
-* symbol_id, unique: true
+* index on portfolio, unique: true,
+* index on symbol_id, unique: true,
