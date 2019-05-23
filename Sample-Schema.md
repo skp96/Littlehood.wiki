@@ -22,18 +22,6 @@
 | user_id | integer | not null, foreign key, index |
 | name | string | not null |
 | symbol | string | not null |
-| change | string | not null |
-| perc_change | string | not null |
-| description | text | not null |
-| ceo | string | not null |
-| employees | integer | not null |
-| headquarters | string | not null |
-| founded | integer | not null |
-| market_cap | float | not null |
-| price_earnings_ratio | float | not null |
-| dividend_yield | float | not null |
-| average_volume | float | not null |
-| sector | string | not null | 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
