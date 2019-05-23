@@ -10,7 +10,6 @@
 | username | string | not null, indexed, unique |
 | session_token | string | not null, unique |
 | password_digest | string | not null |
-| portfolio_value | integer | not null| 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on email, unique: true
@@ -19,10 +18,9 @@
 ### Stocks
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
-| id          | integer | not null, primary key |
+| symbol_id   | string | not null, primary key |
 | user_id | integer | not null, foreign key, index |
 | name | string | not null |
-| symbol | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
