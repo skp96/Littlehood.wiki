@@ -85,5 +85,6 @@
 | :---        | :---      | :---    |
 | id          | integer   | not null, indexed, unique|
 | portfolio_id | integer  | not null, indexed, foreign key, unique|
+| stock_id    | integer   | not null, indexed, foreign key, unique|
 | purchase price | integer | not null|
 | shares | integer | not null | 
