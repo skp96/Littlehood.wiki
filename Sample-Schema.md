@@ -10,6 +10,7 @@
 | username | string | not null, indexed, unique |
 | session_token | string | not null, unique |
 | password_digest | string | not null |
+| portfolio_value | integer | not null| 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on email, unique: true
