@@ -42,12 +42,12 @@
                 sector: "Financial Services"
             }
         }
-        errors: {
+    }
+ errors: {
            login: ["Invalid username or password"],
            transaction: ["Insufficient funds"],
            search: ["Company not found"],
            watchlist: ["Company already in watchlist"]
         },
-    }
 }
 ```
