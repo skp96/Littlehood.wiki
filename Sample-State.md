@@ -19,7 +19,7 @@
             1: {
                 id: 1,
                 user_id: 1,
-                symbol_id: 1,
+                stock_id: 1,
                 transaction_type: "buy",
                 price: 194.58,
                 shares: 350,
@@ -28,7 +28,8 @@
         }
         stocks: {
             "GS": {
-                symbol_id: "GS",
+                stock_id: "1",
+                symbol: "GS"
                 name: "Goldman Sachs",
                 ceo: "David Michael Solomon",
                 employees: 36600,
