@@ -19,8 +19,8 @@
 ### Stocks
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
-| symbol_id   | string | not null, primary key |
-| user_id | integer | not null, indexed, foreign key, index |
+| id   | string | not null, primary key |
+| user_id | integer | not null, indexed, foreign key|
 | name | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -32,11 +32,8 @@
 | :---        | :---      | :--- |
 | id          | integer   | not null, primary key|
 | user_id     | integer   | not null, indexed, foreign key, unique|
-| transaction_id | integer | not null, indexed, foreign key, unique|
 * user_id references Users
 * index on user_id, unique: true
-* transaction_id references Transactions
-* index on transaction_id, unique: true
 
 ### Portfolios Joins 
 | Column Name | Data Type | Details |
@@ -76,10 +73,10 @@
 | :---        | :---      | :---    |
 | id          | integer   | not null, indexed, unique|
 | portfolio_id | integer  | not null, indexed, foreign key, unique|
-| symbol_id    | integer   | not null, indexed, foreign key, unique|
+| stock_id    | integer   | not null, indexed, foreign key, unique|
 | purchase price | integer | not null|
 | shares | integer | not null | 
 * portfolio references Portfolios
-* symbol_id references Stocks
+* stock_id references Stocks
 * index on portfolio, unique: true,
-* index on symbol_id, unique: true,
+* index on stock_id, unique: true,
