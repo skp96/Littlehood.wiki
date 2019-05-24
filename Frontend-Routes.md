@@ -22,7 +22,7 @@
     * Displays list of stocks owned to the right of chart with all stocks on watchlist directly under
     * Displays sector exposure and value by asset informaton on graph
     * Displays list of news updates directly under the chart
-    * Displays a log previous transactions
+    * Displays a log of previous transactions
     * Components:
     *     graph, graph_container, port_graph, sector_graph, value_graph, graph_buttons
     *     stock_index, stock_index_container, stock_index_item
