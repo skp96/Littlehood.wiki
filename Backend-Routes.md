@@ -16,14 +16,16 @@
 
 |Request|Route|Info|
 |-------|-----|----|
-|GET|/api/portfolios/:user_id|return user's portfolio| 
+|GET|/api/portfolios/|return current user's portfolio|
+|POST|/api/portfolios/|return current user's portfolio| 
 
 **Transactions Routes**
 
 |Request|Route|Info|
 |-------|-----|----|
 |GET|/api/transactions|returns transactions made by user|
-|POST|/api/transactions|adds transaction to database|
+|GET|/api/transactions/:id|returns a specific transaction|
+|POST|/api/transaction|adds transaction to database|
 
 **Stock Routes**
 
