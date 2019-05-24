@@ -27,6 +27,7 @@ Littlehood, a Robinhood clone, is free-trading application ideal for investors w
 * User can view the performance of a stock over various time periods
 * User can view information about the company including key financial metrics 
 * User can view recent news about the company
+* User can make transactions
 
 **6. Earnings Estimates vs Actual**
 **(06/08/2019, 1 day)**
