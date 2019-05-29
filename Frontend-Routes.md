@@ -1,7 +1,7 @@
 # **Frontend Routes**
 Components are organized as follows:
 * Root
-* * App
+ * App
 * * * NavBar
 * * * Main Components
 * * * Footer
