@@ -7,7 +7,8 @@
             email: sunnyp@gmail.com
             first_name: Sunny,
             last_name: Patel,
-            portfolio_value: 1000000, 
+            portfolio_value: 1000000,
+            buying_power: 500000,
             transactions: [1, 6, 10],
             watchlist: 1
         }
