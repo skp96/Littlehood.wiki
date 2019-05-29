@@ -1,44 +1,46 @@
 **User Routes**
 
-|Request|Route|Info|
-|-------|-----|----|
-|GET|/api/users/:id|returns specific user info|
-|POST|/api/users|returns new user info to be added to database|
+|Request|Action|Route|Info|
+|-------|------|-----|----|
+| POST  |CREATE|/api/users/|signup new user|
+| GET   |SHOW  |/api/users/:id|returns user information|
 
 **Session Routes**
 
-|Request|Route|Info|
-|-------|-----|----|
-|POST|/api/session|login user|
-|DELETE|/api/session|logout user|
+|Request|Action|Route|Info|
+|-------|------|-----|----|
+|POST   |CREATE|/api/session|creates a new login session for user|
+|DELETE |DESTROY|/api/session|logs user out of current session|
 
 **Portfolio Routes**
 
-|Request|Route|Info|
-|-------|-----|----|
-|GET|/api/portfolios/|return current user's portfolio|
-|POST|/api/portfolios/|return current user's portfolio| 
+|Request|Action|Route|Info|
+|-------|------|-----|----|
+| POST  |CREATE|/api/portfolios/| creates a portfolio for the current user
+| GET   |SHOW  |/api/portfolios/:id| returns the current user's portfolio
+| DELETE|DESTROY|/api/portfolios/:id| delete user portfolio
 
 **Transactions Routes**
 
-|Request|Route|Info|
-|-------|-----|----|
-|GET|/api/transactions|returns transactions made by user|
-|GET|/api/transactions/:id|returns a specific transaction|
-|POST|/api/transaction|adds transaction to database|
+|Request|Action|Route|Info|
+|-------|------|-----|----|
+|POST   |CREATE|/api/transactions/| creates a transaction
+|GET    |INDEX |/api/transactions | returns all transactions
+
 
 **Stock Routes**
 
-|Request|Route|Info|
-|-------|-----|----|
-|GET|/api/stocks/:id|return specific stock info|
-|POST|/api/stocks|adds stock to database|
-|PATCH|/api/stocks/:id|updates specific stock information|
+|Request|Action|Route|Info|
+|-------|------|-----|----|
+|POST   |CREATE|/api/stocks/| creates a stock
+|GET    |INDEX |/api/stocks/| returns all stocks
+|GET    |SHOW  |/api/stocks/:id| returns a specific stock
+|PATCH  |UPDATE|/api/stocks/:id| updates a specific stock
 
 **Watchlist Routes**
 
-|Request|Route|Info|
-|-------|-----|----|
-|GET|/api/watchlists/:user_id|return user's watchlist|
-|POST|/api/watchlists/:watchlist_id/stock/:id|adds watchlist item to database|
-|DELETE|/api/watchlists/:watchlist_id/stock/:id|removes watchlist item from database|
+|Request|Action|Route|Info|
+|-------|------|-----|----|
+|POST   |CREATE|/api/watchlists/| creates a watchlist
+|GET    |SHOW  |/api/watchlists/:id| returns a specific watchlist
+|DELETE |DESTROY|/api/watchlists/:id| removes a specific watchlist
