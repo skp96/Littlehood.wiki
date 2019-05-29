@@ -3,13 +3,21 @@
     entities: {
         users: {
             id: 1,
+            portfolio_id: 1,
             email: sunnyp@gmail.com
             first_name: Sunny,
             last_name: Patel,
             portfolio_value: 1000000, 
-            portfolio: ["GS", "APPL", "FB"],
             transactions: [1, 6, 10],
             watchlist: 1
+        }
+        portfolio: {
+            id: 1,
+            user_id: 1,
+            stocks: {
+                APPL: 50,
+                GS: 25
+            }
         }
         watchlist: {
             id: 1,
@@ -50,5 +58,6 @@
            search: ["Company not found"],
            watchlist: ["Company already in watchlist"]
         },
+session: {currentUserId: 1}
 }
 ```
