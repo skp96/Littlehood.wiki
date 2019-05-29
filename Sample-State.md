@@ -15,7 +15,6 @@
         portfolio: {
             id: 1,
             user_id: 1,
-            cash: 50000
             stocks: {
                 APPL: 50,
                 GS: 25
