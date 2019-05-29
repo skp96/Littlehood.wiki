@@ -9,7 +9,7 @@ Components are organized as follows:
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * /
-* * Splash - introduction page displaying login and signup options
+ * Splash - introduction page displaying login and signup options
 * /signup
 * * SessionForm - a form displaying input fields for user to signup
 * /loggin
