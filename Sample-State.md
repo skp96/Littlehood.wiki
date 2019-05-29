@@ -58,6 +58,7 @@
            search: ["Company not found"],
            watchlist: ["Company already in watchlist"]
         },
-session: {currentUserId: 1}
+ui: {loading: true/false},
+session: {currentUserId: 1},
 }
 ```
