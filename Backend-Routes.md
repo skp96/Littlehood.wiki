@@ -33,7 +33,6 @@
 |-------|------|-----|----|
 |GET    |INDEX |/api/stocks/| returns all stocks
 |GET    |SHOW  |/api/stocks/:id| returns a specific stock
-|PATCH  |UPDATE|/api/stocks/:id| updates a specific stock
 
 **Watchlist Routes**
 
