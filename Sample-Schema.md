@@ -20,8 +20,7 @@
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id   | string | not null, primary key |
-| user_id | integer | not null, indexed, foreign key|
-| name | string | not null |
+| symbol | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
@@ -41,6 +40,7 @@
 | id          | integer   | not null, primary key|
 | portfolio_id| integer   | not null, foreign key, unique|
 | stock_id    | integer   | not null, foreign key, unique|
+| shares      | integer   | not null|
 * portfolio_id references Portfolios
 * stock_id references Stocks
 * portfolio_id, unique: true,
@@ -74,7 +74,6 @@
 | id          | integer   | not null, indexed, unique|
 | portfolio_id | integer  | not null, indexed, foreign key, unique|
 | stock_id    | integer   | not null, indexed, foreign key, unique|
-| transaction_type| string | not null |
 | purchase price | integer | not null|
 | shares | integer | not null | 
 * portfolio references Portfolios
