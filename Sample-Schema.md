@@ -21,10 +21,10 @@
 | :---        | :---     | :--- |
 | id   | string | not null, primary key |
 | symbol | string | not null |
+| name   | string | not null
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* user_id references Users
-* index on user_id
+index on symbol, unique true
 
 ### Portfolios
 | Column Name | Data Type | Details |
