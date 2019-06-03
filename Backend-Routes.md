@@ -16,7 +16,6 @@
 
 |Request|Action|Route|Info|
 |-------|------|-----|----|
-| POST  |CREATE|/api/portfolios/| creates a portfolio for the current user
 | GET   |SHOW  |/api/portfolios/:id| returns the current user's portfolio
 | DELETE|DESTROY|/api/portfolios/:id| delete user portfolio
 
@@ -32,7 +31,6 @@
 
 |Request|Action|Route|Info|
 |-------|------|-----|----|
-|POST   |CREATE|/api/stocks/| creates a stock
 |GET    |INDEX |/api/stocks/| returns all stocks
 |GET    |SHOW  |/api/stocks/:id| returns a specific stock
 |PATCH  |UPDATE|/api/stocks/:id| updates a specific stock
@@ -41,6 +39,5 @@
 
 |Request|Action|Route|Info|
 |-------|------|-----|----|
-|POST   |CREATE|/api/watchlists/| creates a watchlist
 |GET    |SHOW  |/api/watchlists/:id| returns a specific watchlist
 |DELETE |DESTROY|/api/watchlists/:id| removes a specific watchlist
