@@ -17,7 +17,6 @@
 |Request|Action|Route|Info|
 |-------|------|-----|----|
 | GET   |SHOW  |/api/portfolios/:id| returns the current user's portfolio
-| DELETE|DESTROY|/api/portfolios/:id| delete user portfolio
 
 **Transactions Routes**
 
